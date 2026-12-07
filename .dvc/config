@@ -1,0 +1,4 @@
+[core]
+    remote = course-data
+['remote "course-data"']
+    url = ../../dvc-storage
